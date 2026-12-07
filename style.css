@@ -1,0 +1,164 @@
+
+/* Basic settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6f8;
+    color: #222222;
+}
+
+/* Header */
+
+header {
+    background-color: #10243a;
+    color: white;
+    padding: 25px 40px;
+}
+
+/* Company name */
+
+header h1 {
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #b8d7f5;
+}
+
+/* Main content */
+
+main {
+    padding: 50px 40px;
+    min-height: 65vh;
+}
+
+section h2 {
+    color: #10243a;
+    margin-bottom: 20px;
+}
+
+section p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+section img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #10243a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Mobile responsive */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    nav a {
+        padding: 8px;
+        font-size: 15px;
+    }
+
+    main {
+        padding: 30px 20px;
+    }
+
+}
+
+/* Services Design */
+
+.service-container {
+    display: flex;
+    gap: 25px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.service-box {
+    background-color: white;
+    padding: 25px;
+    flex: 1;
+    min-width: 220px;
+    border-radius: 8px;
+    border: 1px solid #dddddd;
+}
+
+.service-box h3 {
+    color: #10243a;
+    margin-bottom: 15px;
+}
+
+.service-box p {
+    line-height: 1.6;
+}
+/* Services Section */
+
+.service-container {
+    display: flex;
+    gap: 25px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.service-box {
+    background-color: white;
+    padding: 25px;
+    flex: 1;
+    min-width: 220px;
+    border-radius: 8px;
+    border: 1px solid #dddddd;
+}
+
+.service-box h3 {
+    color: #10243a;
+    margin-bottom: 15px;
+}
+
+.service-box p {
+    line-height: 1.6;
+}
